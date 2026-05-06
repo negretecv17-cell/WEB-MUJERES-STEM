@@ -1,2 +1,2 @@
 # WEB-MUJERES-STEM
-Es una web sencilla sobre mujeres trabajadoras en STEM
+“Mujeres en STEM” se refiere a la participación y visibilización de mujeres en áreas de ciencia, tecnología, ingeniería y matemáticas, promoviendo la igualdad de oportunidades y rompiendo barreras de género en estos campos.
